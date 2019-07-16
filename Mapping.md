@@ -7,6 +7,7 @@ The code for Russ Station can be found [here](https://github.com/RussStation/Rus
 Now that you have the code downloaded you can open the folder and locate the file russstation.dme 
 >(*you may not see the .dme extension*)
 
+[[images/russstationdme.png]]
 
 
 ## Editing Instances
