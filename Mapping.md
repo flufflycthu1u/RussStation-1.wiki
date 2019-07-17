@@ -37,6 +37,10 @@ Creating your new map is done by clicking New... in the file menu. You will get 
 
 [[images/mapping5.png]]
 
+After making your map file you need to set its dimensions. The x and y values are height and width and z is for vertical levels, however we will probably *never* use multiple levels so z should **always** be 1. The height and width for a station map also have predetermined a predetermined size of 255x255 in order to prevent cases where connected maps have different side lengths.
+
+[[images/mapping11.png]]
+
 Now you are ready to start creating/editing maps. You may have noticed that your left panel has also changed. It should be in the objects tab now, you can switch between the object and file panels using the tabs at the top
 
 [[images/mapping6.png]]
